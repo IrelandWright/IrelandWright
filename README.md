@@ -1,16 +1,19 @@
-## Hi there 👋
+# Sup, I'm IrelandWright 🎧
 
-<!--
-**IrelandWright/IrelandWright** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer who is into CTFs
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Always tinkering. Writing from Noida.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🗣️ Conversational Danish
+- 🌱 Learning Arabic and Hungarian
+- 📍 Based in Noida
+
+## Right now
+
+- 🔨 Building a bot for personal use
+- 🧪 Exploring self-hosting
+- 📍 Around Noida
+
+_Feel free to reach out if something here resonates._
